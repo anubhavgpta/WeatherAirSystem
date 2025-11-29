@@ -1,0 +1,16 @@
+# Core web framework
+fastapi==0.115.0
+uvicorn==0.31.0
+
+# Serial communication with STM32
+pyserial==3.5
+
+# Data handling & CSV logging
+pandas==2.2.3
+
+# Optional - for cross-origin access from your Vite frontend
+python-multipart==0.0.9
+aiofiles==24.1.0
+
+# Optional but recommended for testing & performance
+requests==2.32.3
